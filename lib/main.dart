@@ -130,3 +130,31 @@ class MyHome extends StatelessWidget {
                 ),
               ),
             ),
+
+            Container(
+              width: double.infinity,
+              height: 100,
+              margin: const EdgeInsets.only(bottom: 25),
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: Colors.lightGreen,
+                borderRadius: BorderRadius.circular(15),
+                boxShadow: const [
+                  BoxShadow(
+                    color: Colors.black26,
+                    offset: Offset(2, 2),
+                    blurRadius: 5,
+                  ),
+                ],
+              ),
+              child: const Text(
+                "Container Polos ",
+                style: TextStyle(color: Colors.white, fontSize: 16),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
