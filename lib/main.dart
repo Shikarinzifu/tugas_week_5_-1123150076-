@@ -68,4 +68,38 @@ class MyHome extends StatelessWidget {
               ),
             ),
 
-            
+            Transform.rotate(
+              angle: -math.pi / 18,
+              child: Container(
+                width: double.infinity,
+                height: 150,
+                margin: const EdgeInsets.only(bottom: 25),
+                decoration: BoxDecoration(
+                  gradient: const LinearGradient(
+                    begin: Alignment.topRight,
+                    end: Alignment.bottomLeft,
+                    colors: [Colors.blueGrey, Colors.blue],
+                  ),
+                  borderRadius: BorderRadius.circular(15),
+                  image: const DecorationImage(
+                    image: AssetImage('assets/image/kapal.png'),
+                    fit: BoxFit.cover,
+                    opacity: 0.6,
+                  ),
+                  boxShadow: const [
+                    BoxShadow(
+                      color: Colors.black26,
+                      offset: Offset(3, 3),
+                      blurRadius: 6,
+                    ),
+                  ],
+                ),
+                child: const Center(
+                  child: Text(
+                    "Container miring",
+                    style: TextStyle(color: Colors.white, fontSize: 16),
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+              ),
+            ),
