@@ -103,3 +103,30 @@ class MyHome extends StatelessWidget {
                 ),
               ),
             ),
+
+        Container(
+              width: double.infinity,
+              height: 150,
+              margin: const EdgeInsets.only(bottom: 25),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(15),
+                image: const DecorationImage(
+                  image: AssetImage(
+                      'assets/images/salju.png'),
+                  fit: BoxFit.cover,
+                ),
+              ),
+              child: Container(
+                decoration: BoxDecoration(
+                  color: Colors.black54,
+                  borderRadius: BorderRadius.circular(15),
+                ),
+                child: const Center(
+                  child: Text(
+                    "Container background foto",
+                    style: TextStyle(color: Colors.white, fontSize: 16),
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+              ),
+            ),
